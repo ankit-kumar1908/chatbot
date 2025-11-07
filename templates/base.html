@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} | MindMend</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dark">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="/static/logo.png" alt="MindMend Logo">
+      <span>MindMend</span>
+    </div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/chat" class="start-btn">Start Chat</a>
+      <button id="themeToggle">☀️</button>
+    </div>
+  </nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 MindMend. All rights reserved.</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+flask
+textblob
+python-dotenv
+pyttsx3
+SpeechRecognition
+pyaudio
+genai
